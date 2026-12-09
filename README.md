@@ -2,7 +2,7 @@
 
 A People Operations decision-support dashboard for evaluating **tasks**, not people. It identifies candidates for deterministic automation, AI assistance, or human-led work, and provides an explicit rubric for selecting and evaluating pilots. No LLM is necessary: the scoring logic is explainable and reproducible.
 
-![Dashboard preview](docs/dashboard.png)
+![Dashboard preview](dashboard.png)
 
 ## Run locally
 
@@ -67,7 +67,7 @@ API: `GET /api/tasks`, `POST /api/assess` with `{"tasks": [...]}`, and `POST /ap
 python3 -m unittest discover -s tests -v
 ```
 
-CI is configured for Python 3.10 and 3.12. See [validation notes](docs/validation.md) for build checks.
+CI is configured for Python 3.10 and 3.12. See [validation notes](validation.md) for build checks.
 
 ## Limitations
 
